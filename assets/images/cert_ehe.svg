@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" width="100%" height="100%">
+  <!-- Background -->
+  <rect width="400" height="200" fill="#0c1122"/>
+  <defs>
+    <linearGradient id="eheGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ef4444" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ef4444"/>
+      <stop offset="100%" stop-color="#b91c1c"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="200" fill="url(#eheGrad)"/>
+  
+  <!-- Outer border -->
+  <rect x="10" y="10" width="380" height="180" rx="8" fill="none" stroke="#2a3563" stroke-width="1.5"/>
+  <rect x="15" y="15" width="370" height="170" rx="6" fill="none" stroke="#1b254b" stroke-width="1" stroke-dasharray="8 4"/>
+
+  <!-- Logo Icon -->
+  <g transform="translate(45, 100)">
+    <!-- Shield -->
+    <path d="M-25,-35 L25,-35 L25,-10 C25,15 -0,35 -25,40 C-50,35 -75,15 -75,-10 L-75,-35 Z" fill="url(#shieldGrad)" opacity="0.8"/>
+    <!-- Padlock icon inside shield -->
+    <rect x="-42" y="-12" width="34" height="24" rx="3" fill="#ffffff"/>
+    <path d="M-36,-12 L-36,-20 C-36,-25 -30,-29 -25,-29 C-20,-29 -14,-25 -14,-20 L-14,-12" fill="none" stroke="#ffffff" stroke-width="4"/>
+    <circle cx="-25" cy="0" r="3" fill="#ef4444"/>
+    <path d="M-25,3 L-25,10" stroke="#ef4444" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Content Text -->
+  <text x="140" y="55" font-family="'Space Grotesk', system-ui, sans-serif" font-size="11" font-weight="700" fill="#ef4444" letter-spacing="1">EC-COUNCIL</text>
+  <text x="140" y="80" font-family="'Space Grotesk', system-ui, sans-serif" font-size="16" font-weight="700" fill="#f8fafc">Ethical Hacking</text>
+  <text x="140" y="100" font-family="'Space Grotesk', system-ui, sans-serif" font-size="16" font-weight="700" fill="#f8fafc">Essentials</text>
+  
+  <text x="140" y="130" font-family="'Inter', system-ui, sans-serif" font-size="10" font-weight="500" fill="#94a3b8">CREDENTIAL ID: ECC-EHE-849202</text>
+  
+  <!-- Security Badging -->
+  <rect x="140" y="145" width="90" height="18" rx="3" fill="rgba(239, 68, 68, 0.1)" stroke="rgba(239, 68, 68, 0.3)" stroke-width="1"/>
+  <text x="145" y="157" font-family="'Fira Code', monospace" font-size="8" font-weight="600" fill="#ef4444">VERIFIED_SEC_EHE</text>
+</svg>

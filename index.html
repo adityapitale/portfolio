@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>Aditya Pitale | Cybersecurity Specialist & Computer Science Portfolio</title>
+    <meta name="description" content="Portfolio of Aditya Pitale, a Computer Science and Engineering student at MIT ADT University specializing in Cyber Security. Explores projects in Splunk brute-force detection, OTP bypass, and endpoint security.">
+    <meta name="keywords" content="Aditya Pitale, Cyber Security, Portfolio, Computer Science, MIT ADT, Ethical Hacking, Splunk, Burp Suite, Python, Flask, Threat Intelligence">
+    <meta name="author" content="Aditya Pitale">
+    
+    <!-- Open Graph / Facebook / LinkedIn -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://adityapitale.vercel.app">
+    <meta property="og:title" content="Aditya Pitale | Cybersecurity Specialist Portfolio">
+    <meta property="og:description" content="B.Tech Computer Science & Cyber Security student at MIT ADT University. Dedicated to threat intelligence, secure coding, and penetration testing.">
+    <meta property="og:image" content="assets/images/og-preview.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Aditya Pitale | Cybersecurity Specialist Portfolio">
+    <meta property="twitter:description" content="B.Tech Computer Science & Cyber Security student at MIT ADT University. Dedicated to threat intelligence, secure coding, and penetration testing.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Fira+Code:wght@400;500&family=JetBrains+Mono:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/lucide@0.344.0/dist/umd/lucide.min.js"></script>
+</head>
+<body>
+    <!-- Cyber Grid Canvas / Scanlines Background -->
+    <div class="cyber-grid"></div>
+    <div class="scanlines"></div>
+
+    <!-- Navigation Header -->
+    <header class="header">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-accent">[</span> ADITYA_PITALE <span class="logo-accent">]</span>
+            </a>
+            
+            <nav class="nav-links">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#certifications" class="nav-link">Certificates</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#visits" class="nav-link">Visits</a>
+                <a href="#contact" class="nav-link btn-secondary-nav">Get In Touch</a>
+            </nav>
+
+            <div class="nav-status">
+                <span class="status-indicator-dot"></span>
+                <span class="status-text">SEEKING: SECURITY INTERN</span>
+            </div>
+            
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-menu-toggle" id="menuToggle" aria-label="Toggle Navigation Menu">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Nav Overlay -->
+    <div class="mobile-nav" id="mobileNav">
+        <div class="mobile-nav-links">
+            <a href="#about" class="mobile-link">About</a>
+            <a href="#skills" class="mobile-link">Skills</a>
+            <a href="#projects" class="mobile-link">Projects</a>
+            <a href="#certifications" class="mobile-link">Certificates</a>
+            <a href="#experience" class="mobile-link">Experience</a>
+            <a href="#visits" class="mobile-link">Visits</a>
+            <a href="#contact" class="mobile-link mobile-btn">Get In Touch</a>
+        </div>
+    </div>
+
+    <!-- Main Container -->
+    <main class="main-content">
+        
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <div class="hero-tag-badge">
+                    <i data-lucide="shield-check" class="badge-icon"></i>
+                    <span>B.TECH // CYBER SECURITY // 2027</span>
+                </div>
+                
+                <h1 class="hero-title">
+                    DEDICATED TO BUILDING A SAFER DIGITAL WORLD... <br>
+                    I AM <span class="glow-text text-accent glitch-effect" id="typingName" data-text="Aditya Pitale">Aditya Pitale</span>
+                </h1>
+                
+                <p class="hero-tagline" id="heroTagline">
+                    Exploring cybersecurity, digital forensics, and secure infrastructure.
+                </p>
+                
+                <div class="hero-meta-grid">
+                    <div class="meta-item">
+                        <span class="meta-label">SPECIALIZATION:</span>
+                        <span class="meta-value text-accent">Cyber Security</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-label">LOCATION:</span>
+                        <span class="meta-value">Pune, Maharashtra 🇮🇳</span>
+                    </div>
+                </div>
+
+                <!-- Call to Action & Contacts -->
+                <div class="hero-actions">
+                    <a href="assets/resume.pdf" class="btn-primary" id="resumeCTA" target="_blank" rel="noopener noreferrer">
+                        <i data-lucide="file-down"></i>
+                        <span>Access My Resume</span>
+                        <span class="btn-glow"></span>
+                    </a>
+                    
+                    <div class="hero-contacts-grid">
+                        <a href="mailto:pitaleaditya1212@gmail.com" class="hero-contact-card" title="Send Email">
+                            <i data-lucide="mail"></i>
+                            <div class="contact-details">
+                                <span class="contact-lbl">Email</span>
+                                <span class="contact-val">pitaleaditya1212@gmail.com</span>
+                            </div>
+                        </a>
+                        
+                        <a href="tel:+919422633829" class="hero-contact-card" title="Call Me">
+                            <i data-lucide="phone"></i>
+                            <div class="contact-details">
+                                <span class="contact-lbl">Phone</span>
+                                <span class="contact-val">+91 9422633829</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Social Bar -->
+                <div class="hero-social-bar">
+                    <span class="social-title">EXTERNAL CHANNELS:</span>
+                    <div class="social-links">
+                        <a href="https://github.com/AdityaPitale" class="social-link-icon" target="_blank" rel="noopener noreferrer" id="githubLink">
+                            <i data-lucide="github"></i>
+                            <span>GitHub</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/aditya-pitale-964b88290/" class="social-link-icon" target="_blank" rel="noopener noreferrer" id="linkedinLink">
+                            <i data-lucide="linkedin"></i>
+                            <span>LinkedIn</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Hero Cyber Console Terminal Mockup -->
+            <div class="hero-terminal">
+                <div class="terminal-header">
+                    <div class="terminal-dots">
+                        <span class="dot dot-red"></span>
+                        <span class="dot dot-yellow"></span>
+                        <span class="dot dot-green"></span>
+                    </div>
+                    <span class="terminal-title">active_session@aditya_sec_ops:~</span>
+                    <i data-lucide="terminal" class="terminal-header-icon"></i>
+                </div>
+                <div class="terminal-body" id="terminalLog">
+                    <div class="log-line text-muted">[21:36:09] Initializing secure handshake...</div>
+                    <div class="log-line text-muted">[21:36:10] Establishing TCP connection on port 443...</div>
+                    <div class="log-line text-success">[21:36:10] SSL Handshake Successful. Encrypted AES-256 GCM.</div>
+                    <div class="log-line">Identity verification check:</div>
+                    <div class="log-line text-accent">NAME: Aditya Pitale</div>
+                    <div class="log-line text-accent">ROLE: Cyber Security Spec. (MIT ADT)</div>
+                    <div class="log-line text-accent">CORE: Splunk, Burp Suite, Network Security</div>
+                    <div class="log-line text-muted">Loading environment variables...</div>
+                    <div class="log-line text-success">Environment initialized. Systems operational.</div>
+                    <div class="log-line command-line"><span class="prompt">$</span> grep -r "expert_skills" ./profile</div>
+                    <div class="log-line text-warning">Splunk, Burp Suite, Wireshark, Nmap, Metasploit, Python, C++, Flask...</div>
+                    <div class="log-line cursor-line"><span class="prompt">$</span> <span class="blinking-cursor">_</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="section reveal">
+            <div class="section-header">
+                <div class="section-title-wrap">
+                    <span class="section-num">01.</span>
+                    <h2 class="section-title">Security Dossier</h2>
+                </div>
+                <div class="header-line"></div>
+            </div>
+            
+            <div class="about-grid">
+                <div class="about-dossier-card">
+                    <div class="card-glow"></div>
+                    <div class="dossier-header">
+                        <i data-lucide="user" class="dossier-icon"></i>
+                        <h3>PERSONNEL IDENTITY</h3>
+                    </div>
+                    <div class="dossier-body">
+                        <p class="dossier-text">
+                            I am a B.Tech Computer Science and Engineering student at <strong>MIT ADT University, Pune (2023-2027)</strong>, specializing in <strong>Cyber Security</strong>.
+                        </p>
+                        <p class="dossier-text">
+                            Passionate about cybersecurity and digital forensics, with interests in threat detection, vulnerability assessment, network security, and application security. I enjoy exploring security tools and building practical solutions to identify vulnerabilities and strengthen digital systems.
+                        </p>
+                        <div class="dossier-bullet-grid">
+                            <div class="dossier-bullet">
+                                <span class="bullet-tag">STATUS:</span>
+                                <span class="bullet-val">Aspiring Security Analyst</span>
+                            </div>
+                            <div class="dossier-bullet">
+                                <span class="bullet-tag">FOCUS:</span>
+                                <span class="bullet-val">SOC Operations & Digital Forensics</span>
+                            </div>
+                            <div class="dossier-bullet">
+                                <span class="bullet-tag">LOCATION:</span>
+                                <span class="bullet-val">Pune, Maharashtra</span>
+                            </div>
+                            <div class="dossier-bullet">
+                                <span class="bullet-tag">CGPA:</span>
+                                <span class="bullet-val">8.8/10</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="dashboard-stats-card">
+                    <div class="stats-grid">
+                        <div class="stat-box">
+                            <span class="stat-num text-accent" id="statProjects">04</span>
+                            <span class="stat-lbl">Projects Developed</span>
+                        </div>
+                        <div class="stat-box">
+                            <span class="stat-num text-accent" id="statCertifications">04</span>
+                            <span class="stat-lbl">Earned Credentials</span>
+                        </div>
+                        <div class="stat-box">
+                            <span class="stat-num text-accent" id="statTools">12+</span>
+                            <span class="stat-lbl">Tools & Frameworks</span>
+                        </div>
+                        <div class="stat-box">
+                            <span class="stat-num text-accent" id="statCompetencies">08+</span>
+                            <span class="stat-lbl">Core Competencies</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Skills Section -->
+        <section id="skills" class="section reveal">
+            <div class="section-header">
+                <div class="section-title-wrap">
+                    <span class="section-num">02.</span>
+                    <h2 class="section-title">Technical Arsenal</h2>
+                </div>
+                <div class="header-line"></div>
+            </div>
+            
+            <!-- Skill Cards Dashboard Layout -->
+            <div class="skills-dashboard" id="skillsDashboard">
+                <!-- Injected dynamically via script.js -->
+                <div class="loading-placeholder">Scanning system capabilities...</div>
+            </div>
+        </section>
+
+        <!-- Projects Portfolio Section -->
+        <section id="projects" class="section reveal">
+            <div class="section-header">
+                <div class="section-title-wrap">
+                    <span class="section-num">03.</span>
+                    <h2 class="section-title">Projects & Implementations</h2>
+                </div>
+                <div class="header-line"></div>
+            </div>
+            
+            <p class="section-intro">
+                A collection of cybersecurity projects and practical implementations focused on threat detection, vulnerability assessment, digital security, and application development.
+            </p>
+            
+            <!-- Projects Grid -->
+            <div class="projects-grid" id="projectsGrid">
+                <!-- Injected dynamically via script.js -->
+                <div class="loading-placeholder">Loading artifact repositories...</div>
+            </div>
+
+            <!-- Load More Projects Button -->
+            <div class="load-more-container" id="projectsLoadMoreContainer" style="display: none;">
+                <button id="btnProjectsLoadMore" class="btn-load-more">
+                    <i data-lucide="chevron-down"></i>
+                    <span>Show More Projects</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- Certifications & Credentials Section -->
+        <section id="certifications" class="section reveal">
+            <div class="section-header">
+                <div class="section-title-wrap">
+                    <span class="section-num">04.</span>
+                    <h2 class="section-title">Verified Credentials</h2>
+                </div>
+                <div class="header-line"></div>
+            </div>
+            
+            <p class="section-intro">
+                A collection of professional certifications and learning credentials showcasing knowledge in cybersecurity, cloud security, threat detection, and defensive security practices.
+            </p>
+            
+            <!-- Certifications Gallery -->
+            <div class="certifications-gallery" id="certificationsGallery">
+                <!-- Injected dynamically via script.js -->
+                <div class="loading-placeholder">Verifying credential tokens...</div>
+            </div>
+
+            <!-- Load More Credentials Button -->
+            <div class="load-more-container" id="certsLoadMoreContainer" style="display: none;">
+                <button id="btnCertsLoadMore" class="btn-load-more">
+                    <i data-lucide="chevron-down"></i>
+                    <span>Show More Credentials</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- Experience & Community Involvement Section -->
+        <section id="experience" class="section reveal">
+            <div class="section-header">
+                <div class="section-title-wrap">
+                    <span class="section-num">05.</span>
+                    <h2 class="section-title">Experience & Operations</h2>
+                </div>
+                <div class="header-line"></div>
+            </div>
+            
+            <!-- Experience Timeline -->
+            <div class="experience-timeline" id="experienceTimeline">
+                <!-- Injected dynamically via script.js -->
+                <div class="loading-placeholder">Decrypting operational timeline...</div>
+            </div>
+        </section>
+
+        <!-- Summits & Site Visits Section -->
+        <section id="visits" class="section reveal">
+            <div class="section-header">
+                <div class="section-title-wrap">
+                    <span class="section-num">06.</span>
+                    <h2 class="section-title">Field Engagements & Summits</h2>
+                </div>
+                <div class="header-line"></div>
+            </div>
+            
+            <p class="section-intro">
+                Exploring emerging technologies and industry practices through cybersecurity conferences, technology events, and industrial visits, gaining first-hand insights into enterprise security and infrastructure.
+            </p>
+            
+            <div class="visits-grid" id="visitsGrid">
+                <!-- Injected dynamically via script.js -->
+                <div class="loading-placeholder">Loading field records...</div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section reveal">
+            <div class="section-header">
+                <div class="section-title-wrap">
+                    <span class="section-num">07.</span>
+                    <h2 class="section-title">Let's Connect</h2>
+                </div>
+                <div class="header-line"></div>
+            </div>
+            
+            <div class="contact-container">
+                <div class="contact-info-panel">
+                    <h3>GET IN TOUCH</h3>
+                    <p class="contact-desc">
+                        Have a question, collaboration idea, or cybersecurity opportunity? I'd love to hear from you. Feel free to reach out using the form below or connect with me directly.
+                    </p>
+                    
+                    <div class="contact-direct-links">
+                        <div class="direct-link-card" id="copyEmail" title="Click to copy email">
+                            <i data-lucide="mail"></i>
+                            <div class="link-info">
+                                <span class="link-label">SECURE EMAIL</span>
+                                <span class="link-value font-mono">pitaleaditya1212@gmail.com</span>
+                            </div>
+                            <span class="copy-hint" id="emailCopyHint"><i data-lucide="copy" class="small-icon"></i> Copy</span>
+                        </div>
+                        
+                        <div class="direct-link-card" id="copyPhone" title="Click to copy phone">
+                            <i data-lucide="phone"></i>
+                            <div class="link-info">
+                                <span class="link-label">TELEPHONY SECURE LINK</span>
+                                <span class="link-value font-mono">+91 9422633829</span>
+                            </div>
+                            <span class="copy-hint" id="phoneCopyHint"><i data-lucide="copy" class="small-icon"></i> Copy</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Contact Form Card -->
+                <div class="contact-form-card">
+                    <div class="card-glow"></div>
+                    <form id="contactForm" class="contact-form" novalidate>
+                        <div class="form-group">
+                            <label for="formName" class="form-label">Your Name <span class="text-accent">*</span></label>
+                            <div class="input-wrapper">
+                                <i data-lucide="user" class="input-icon"></i>
+                                <input type="text" id="formName" name="name" class="form-input" placeholder="Enter your full name" required>
+                                <span class="validation-status status-valid"><i data-lucide="check-circle"></i></span>
+                                <span class="validation-status status-invalid"><i data-lucide="x-circle"></i></span>
+                            </div>
+                            <span class="form-error" id="nameError">Name identification token is required.</span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="formEmail" class="form-label">	Email Address <span class="text-accent">*</span></label>
+                            <div class="input-wrapper">
+                                <i data-lucide="at-sign" class="input-icon"></i>
+                                <input type="email" id="formEmail" name="email" class="form-input" placeholder="Enter your email address" required>
+                                <span class="validation-status status-valid"><i data-lucide="check-circle"></i></span>
+                                <span class="validation-status status-invalid"><i data-lucide="x-circle"></i></span>
+                            </div>
+                            <span class="form-error" id="emailError">Please input a valid SMTP email syntax.</span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="formMessage" class="form-label">Your Message <span class="text-accent">*</span></label>
+                            <div class="input-wrapper">
+                                <textarea id="formMessage" name="message" class="form-textarea" placeholder="Write your message here..." required></textarea>
+                                <span class="validation-status status-valid textarea-status"><i data-lucide="check-circle"></i></span>
+                                <span class="validation-status status-invalid textarea-status"><i data-lucide="x-circle"></i></span>
+                            </div>
+                            <span class="form-error" id="messageError">Please enter your message before submitting.</span>
+                        </div>
+                        
+                        <button type="submit" class="btn-primary form-submit-btn" id="submitBtn">
+                            <i data-lucide="send"></i>
+                            <span>Send Message</span>
+                            <span class="btn-glow"></span>
+                        </button>
+                        
+                        <div class="form-alert" id="formAlert"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+        
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo footer-logo">
+                    <span class="logo-accent">[</span> ADITYA_PITALE <span class="logo-accent">]</span>
+                </a>
+                <p class="footer-tagline">B.Tech CSE student specializing in Cyber Security. Protecting infrastructures, developing secure tools, hunting threats.</p>
+            </div>
+            
+            <div class="footer-nav">
+                <h4>CHANNELS</h4>
+                <div class="footer-social-links">
+                    <a href="https://github.com/AdityaPitale" target="_blank" rel="noopener noreferrer" class="footer-social-link" id="footerGithub">
+                        <i data-lucide="github"></i>
+                        <span>GitHub</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/aditya-pitale-964b88290/" target="_blank" rel="noopener noreferrer" class="footer-social-link" id="footerLinkedin">
+                        <i data-lucide="linkedin"></i>
+                        <span>LinkedIn</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p class="footer-copy">
+                &copy; 2026 Aditya Pitale. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Certificate Lightbox Modal -->
+    <div id="certModal" class="cert-modal">
+        <div class="cert-modal-content-wrap">
+            <span class="cert-modal-close" id="certModalClose">&times;</span>
+            <h3 id="certModalTitle" class="cert-modal-title">Certificate Title</h3>
+            <p id="certModalIssuer" class="cert-modal-issuer">Issuer Name</p>
+            <div class="cert-modal-img-container">
+                <img id="certModalImg" src="" alt="Certificate View" class="cert-modal-img">
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification for clipboard copying -->
+    <div class="toast" id="clipboardToast">
+        <i data-lucide="check-circle" class="toast-icon text-success"></i>
+        <span class="toast-message" id="toastMessage">Copied secure address to clipboard!</span>
+    </div>
+
+    <!-- Inject data.js and script.js -->
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

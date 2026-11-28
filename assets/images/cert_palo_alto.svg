@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" width="100%" height="100%">
+  <!-- Background -->
+  <rect width="400" height="200" fill="#0c1122"/>
+  <defs>
+    <linearGradient id="paGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#4f46e5" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="globeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#0891b2"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="200" fill="url(#paGrad)"/>
+  
+  <!-- Outer border -->
+  <rect x="10" y="10" width="380" height="180" rx="8" fill="none" stroke="#2a3563" stroke-width="1.5"/>
+  <rect x="15" y="15" width="370" height="170" rx="6" fill="none" stroke="#1b254b" stroke-width="1" stroke-dasharray="8 4"/>
+
+  <!-- Logo Icon -->
+  <g transform="translate(45, 100)">
+    <!-- Globe/Grid network node representation -->
+    <circle cx="-25" cy="0" r="30" fill="none" stroke="url(#globeGrad)" stroke-width="2" opacity="0.8"/>
+    <!-- Intersecting ellipses -->
+    <ellipse cx="-25" cy="0" rx="30" ry="12" fill="none" stroke="#06b6d4" stroke-width="1" opacity="0.6"/>
+    <ellipse cx="-25" cy="0" rx="12" ry="30" fill="none" stroke="#06b6d4" stroke-width="1" opacity="0.6"/>
+    <!-- Key center -->
+    <circle cx="-25" cy="0" r="6" fill="#06b6d4"/>
+    <!-- Connecting points -->
+    <circle cx="-55" cy="0" r="3" fill="#ffffff"/>
+    <circle cx="5" cy="0" r="3" fill="#ffffff"/>
+    <circle cx="-25" cy="-30" r="3" fill="#ffffff"/>
+    <circle cx="-25" cy="30" r="3" fill="#ffffff"/>
+  </g>
+
+  <!-- Content Text -->
+  <text x="140" y="55" font-family="'Space Grotesk', system-ui, sans-serif" font-size="11" font-weight="700" fill="#06b6d4" letter-spacing="1">PALO ALTO NETWORKS</text>
+  <text x="140" y="80" font-family="'Space Grotesk', system-ui, sans-serif" font-size="16" font-weight="700" fill="#f8fafc">Cybersecurity</text>
+  <text x="140" y="100" font-family="'Space Grotesk', system-ui, sans-serif" font-size="16" font-weight="700" fill="#f8fafc">Virtual Internship</text>
+  
+  <text x="140" y="130" font-family="'Inter', system-ui, sans-serif" font-size="10" font-weight="500" fill="#94a3b8">CREDENTIAL ID: PANW-VIC-77382</text>
+  
+  <!-- Security Badging -->
+  <rect x="140" y="145" width="90" height="18" rx="3" fill="rgba(6, 182, 212, 0.1)" stroke="rgba(6, 182, 212, 0.3)" stroke-width="1"/>
+  <text x="145" y="157" font-family="'Fira Code', monospace" font-size="8" font-weight="600" fill="#06b6d4">PANW_CLOUD_SEC</text>
+</svg>
